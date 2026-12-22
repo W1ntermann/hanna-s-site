@@ -82,6 +82,17 @@ export default function InvitationPage() {
             <span>Перейти в канал</span>
           </a>
 
+          <div className="mt-10 flex flex-col items-center gap-5 sm:flex-row sm:justify-center sm:gap-8">
+            {benefits.map((benefit) => (
+              <h3
+                key={benefit.id}
+                className="text-sm font-semibold leading-none text-[var(--text)]"
+              >
+                {benefit.title}
+              </h3>
+            ))}
+          </div>
+
           <div className="mx-auto mt-14 max-w-[680px] text-left">
             <div className="space-y-5 text-[16px] leading-[1.75] text-[var(--text)]">
               <p>
@@ -118,16 +129,6 @@ export default function InvitationPage() {
             Без безкоштовних курсів з налаштування реклами й порад для новачків
             </p>
           </div>
-        </div>
-
-        <div className="mt-12 flex flex-row gap-6 justify-center">
-          {benefits.map((benefit) => (
-            <div key={benefit.id} className="text-center flex-1 max-w-[240px]">
-              <h3 className="text-sm font-semibold leading-none text-[var(--text)] mb-2">
-                {benefit.title}
-              </h3>
-            </div>
-          ))}
         </div>
     </SiteLayout>
   );
