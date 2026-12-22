@@ -61,10 +61,6 @@ export default function InvitationPage() {
               Отримати доступ до Telegram
             </a>
             </div>
-
-            <p className="mt-5 text-center text-xs leading-relaxed text-[var(--text-muted)]">
-              «Без безкоштовних курсів з налаштування реклами й порад для новачків».
-            </p>
           </div>
         </div>
     </SiteLayout>
