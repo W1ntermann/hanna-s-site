@@ -85,6 +85,35 @@ export default function InvitationPage() {
           <span>Перейти в канал</span>
         </a>
 
+        <div className="mx-auto max-w-[880px] px-6 py-12 md:py-20 space-y-10">
+          <p className="mx-auto mt-4 max-w-[600px] text-center text-[16px] leading-[1.6] text-[var(--text)] whitespace-pre-line">
+            Робочий простір для таргетологів і невеликих агентств, які залучають клієнтів на себе
+
+            Для тих, хто вже працює з лід-формами та стандартним лідогеном, але впирається в одне й те саме:
+
+            • заявки є, але продавати холоднім лідам складно;
+            • клієнти залишають контакти, порівнюють ціни, просять кейси й не бачать цінності вашої роботи.
+
+            Показую логіку смислових воронок між рекламним кліком і заявкою, щоб потенційний замовник знайомився з вашим підходом, аргументами й рівнем ще до першого контакту.
+
+            Якщо ваш чек від $800 і ви хочете змінити не черговий рекламний інструмент, а саму модель входу клієнта — доступ відкритий.
+
+            <a
+              href="https://t.me/+BX_IRfmNH0gyMDky"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#0088cc] px-6 py-3 text-sm font-medium text-white shadow-[0_5px_0_#006fa3] shadow-[0_12px_30px_-8px_rgba(0,136,204,0.35)] transition-all duration-250 hover:bg-[#006fa3] active:translate-y-[3px] active:shadow-[0_2px_0_#005a8a]"
+            >
+              <Send className="h-4 w-4" fill="currentColor" />
+              Отримати доступ до Telegram
+            </a>
+          </p>
+
+          <p className="mt-3 text-sm leading-relaxed text-[var(--text-muted)]">
+            Без безкоштовних курсів з налаштування реклами й порад для новачків
+          </p>
+        </div>
+
         <div className="mt-12 flex flex-row gap-6 justify-center">
           {benefits.map((benefit) => (
             <div key={benefit.id} className="text-center flex-1 max-w-[240px]">
